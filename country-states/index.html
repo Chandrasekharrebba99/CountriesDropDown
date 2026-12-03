@@ -60,7 +60,7 @@ let user_country_code = "IN";
         }
         let option = '';
         if (states.length > 0) {
-            option = '<select id="state">\n';
+            option = '<select id="state">\n<option value="">Select state or region</option>\n';
             for (let i = 0; i < states.length; i++) {
                 option += '<option value="'+states[i].code+'">'+states[i].name+'</option>';
             }
